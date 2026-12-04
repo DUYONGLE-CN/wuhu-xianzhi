@@ -1,0 +1,31 @@
+{
+  "title": "《蕪湖縣志》卷首與卷一《地里志》標點校勘稿（v0.4 徵求意見稿）",
+  "description": "<p>民國二年（1913）木活字重印本《蕪湖縣志》（清嘉慶十二年梁啓讓修、陳春華等纂）卷首與卷一《地里志》之標點校勘稿。</p><p>底本為國家圖書館「中華古籍資源庫」影印件（書號 312001066022，bid 73055），僅存一冊，無對校本，故所校止於本校與理校。</p><p>v0.4：全稿 111 頁，校記 396 條，待核 275 條，闕文或漫漶符 47 處，卷一正文 29,590 字。正文用繁體、異體字照錄，校記集中於篇末並標明字詞／事實性質；另附《異體字表》《待核總表》《按葉校對清單》《職名表》。</p><p>本稿為人機協作產物：初稿由大型語言模型逐葉讀圖轉錄，繼由校者逐葉對原圖核讀、斷句、出校。詳見全稿凡例與校者自述。</p>",
+  "creators": [
+    {
+      "name": "Du, Yongle",
+      "affiliation": "Wuhu University (蕪湖學院)",
+      "orcid": "0009-0009-0322-402X"
+    }
+  ],
+  "license": "CC-BY-SA-4.0",
+  "access_right": "open",
+  "upload_type": "publication",
+  "publication_type": "other",
+  "publication_date": "2026-11-24",
+  "version": "v0.4",
+  "language": "zho",
+  "keywords": [
+    "蕪湖縣志",
+    "地方志",
+    "古籍整理",
+    "標點校勘",
+    "異體字",
+    "古籍數字化",
+    "Wuhu County Gazetteer",
+    "local gazetteers",
+    "textual criticism",
+    "variant characters"
+  ],
+  "notes": "徵求意見稿，不作定論引用。賜教：me@duyongle.cn"
+}
