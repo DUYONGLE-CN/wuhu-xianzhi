@@ -17,6 +17,7 @@ version: "v0.4"
 date-released: "2026-11-24"
 license: "CC-BY-SA-4.0"
 repository-code: "https://github.com/DUYONGLE-CN/wuhu-xianzhi"
+doi: "10.5281/zenodo.24814380"
 keywords:
   - 蕪湖縣志
   - 地方志
